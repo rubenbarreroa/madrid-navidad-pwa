@@ -1,0 +1,658 @@
+{
+  "meta": {
+    "appTitle": {
+      "ru": "Зимний Мадрид",
+      "es": "Madrid en Navidad"
+    },
+    "pageTitle": {
+      "ru": "Зимний Мадрид · 21–26 декабря",
+      "es": "Madrid en Navidad · 21–26 diciembre"
+    },
+    "subtitle": {
+      "ru": "21–26 декабря 2026 · Карманный гид",
+      "es": "21–26 diciembre 2026 · Guía de bolsillo"
+    }
+  },
+  "ui": {
+    "todayBadge": {
+      "ru": "Сегодня",
+      "es": "Hoy"
+    },
+    "visualGuideShort": {
+      "ru": "Гид",
+      "es": "Guía"
+    },
+    "visualGuideBtn": {
+      "ru": "🗺️ Визуальный гид",
+      "es": "🗺️ Guía visual"
+    },
+    "visualGuideAria": {
+      "ru": "Открыть визуальный гид по Мадриду",
+      "es": "Abrir guía visual de Madrid"
+    },
+    "openFullSize": {
+      "ru": "Открыть в полном размере",
+      "es": "Abrir a tamaño completo"
+    },
+    "closeModal": {
+      "ru": "Закрыть",
+      "es": "Cerrar"
+    },
+    "transportLabel": {
+      "ru": "Транспорт",
+      "es": "Transporte"
+    },
+    "clothingLabel": {
+      "ru": "Одежда",
+      "es": "Abrigo"
+    },
+    "extraColdBadge": {
+      "ru": "Очень холодно · утеплиться",
+      "es": "Frío extra · abrigo térmico"
+    },
+    "alertLabel": {
+      "ru": "Важно",
+      "es": "Aviso importante"
+    },
+    "audioLabel": {
+      "ru": "Аудиогид",
+      "es": "Audioguía"
+    },
+    "audioError": {
+      "ru": "Не удалось загрузить аудио. Проверьте подключение или обновите страницу.",
+      "es": "No se pudo cargar el audio. Comprueba la conexión o recarga la página."
+    },
+    "openInMaps": {
+      "ru": "Открыть на карте",
+      "es": "Abrir en Google Maps"
+    },
+    "usefulHeading": {
+      "ru": "Полезное",
+      "es": "Info útil"
+    },
+    "checklistProgress": {
+      "ru": "Готово",
+      "es": "Listo"
+    },
+    "daysNavAria": {
+      "ru": "Выбор дня поездки",
+      "es": "Selector de días del viaje"
+    }
+  },
+  "infographic": {
+    "title": {
+      "ru": "Зимний Мадрид — 4 волшебных прогулки",
+      "es": "Madrid en Navidad — 4 paseos mágicos"
+    },
+    "src": "./images/infografia.png"
+  },
+  "days": [
+    {
+      "date": "2026-12-21",
+      "dayShort": {
+        "ru": "Пн",
+        "es": "Lun"
+      },
+      "dayNum": "21",
+      "dateFull": {
+        "ru": "Понедельник, 21 декабря",
+        "es": "Lunes, 21 de diciembre"
+      },
+      "title": {
+        "ru": "Ботанический сад и рождественские огни",
+        "es": "Jardín Botánico y Luces del Centro"
+      },
+      "transport": {
+        "ru": "Автобус 341 (выезд ровно в 14:30 из Велильи)",
+        "es": "Bus 341 (salida puntual 14:30 desde Velilla)"
+      },
+      "clothing": {
+        "ru": "Тёплая зимняя куртка",
+        "es": "Abrigo normal de invierno"
+      },
+      "extraCold": false,
+      "stops": [
+        {
+          "time": "15:30–18:00",
+          "title": {
+            "ru": "Королевский ботанический сад",
+            "es": "Real Jardín Botánico"
+          },
+          "description": {
+            "ru": "Дневная прогулка по тёплым оранжереям (павильоны Сантьяго Кастровьехо и Граэльс) и знакомство с коллекцией бонсай.",
+            "es": "Visita diurna a los invernaderos (Santiago Castroviejo y Graells) y a la colección de bonsáis."
+          },
+          "alert": {
+            "ru": "Дневное посещение без рождественской иллюминации; сад закрывается в 18:00 — лучше выехать из Велильи ровно в 14:30.",
+            "es": "Visita diurna sin iluminación navideña; cierra a las 18:00 (conviene salir puntuales a las 14:30)."
+          },
+          "audio": {
+            "src": "./audio/01_botanico.mp3",
+            "title": {
+              "ru": "Аудиогид: Королевский ботанический сад",
+              "es": "Audioguía: Real Jardín Botánico"
+            }
+          },
+          "mapsLinks": [
+            {
+              "label": {
+                "ru": "Ботанический сад",
+                "es": "Real Jardín Botánico"
+              },
+              "query": "Real Jardín Botánico Madrid"
+            }
+          ]
+        },
+        {
+          "time": "18:00–20:30",
+          "title": {
+            "ru": "Прогулка под огнями центра",
+            "es": "Paseo iluminado por el centro"
+          },
+          "description": {
+            "ru": "Спокойная прогулка по ровным улицам: бульвар Прадо, улица Алькала, площадь Пуэрта-дель-Соль и Гран-Виа в праздничной иллюминации.",
+            "es": "Paseo llano por Paseo del Prado, Alcalá, Puerta del Sol y Gran Vía disfrutando de las luces de Navidad."
+          },
+          "mapsLinks": [
+            {
+              "label": {
+                "ru": "Пуэрта-дель-Соль",
+                "es": "Puerta del Sol"
+              },
+              "query": "Puerta del Sol Madrid"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "date": "2026-12-22",
+      "dayShort": {
+        "ru": "Вт",
+        "es": "Mar"
+      },
+      "dayNum": "22",
+      "dateFull": {
+        "ru": "Вторник, 22 декабря",
+        "es": "Martes, 22 de diciembre"
+      },
+      "title": {
+        "ru": "Свободное утро и шоу дронов SkyShow",
+        "es": "Mañana libre y SkyShow de Drones"
+      },
+      "transport": {
+        "ru": "Автобус 341 + метро L6 (Moncloa) + короткий Uber",
+        "es": "Bus 341 + Metro L6 (Moncloa) + Uber corto"
+      },
+      "clothing": {
+        "ru": "Очень тёплая одежда и обувь (открытая площадка)",
+        "es": "Abrigo térmico extra (recinto abierto)"
+      },
+      "extraCold": true,
+      "stops": [
+        {
+          "time": "10:00–15:30",
+          "title": {
+            "ru": "Спокойное утро в Велилье",
+            "es": "Mañana tranquila en Velilla"
+          },
+          "description": {
+            "ru": "Отдых, неспешный завтрак и домашние дела без суеты перед вечерней поездкой.",
+            "es": "Descanso y recados sin prisas antes del plan de la tarde."
+          }
+        },
+        {
+          "time": {
+            "ru": "до 18:00",
+            "es": "antes de 18:00"
+          },
+          "title": {
+            "ru": "SkyShow / SkyMas на ипподроме Сарсуэла",
+            "es": "SkyShow / SkyMas en Hipódromo de la Zarzuela"
+          },
+          "description": {
+            "ru": "Рождественское шоу дронов под открытым небом. Билеты уже забронированы заранее.",
+            "es": "Espectáculo navideño de drones al aire libre. Entradas ya reservadas."
+          },
+          "alert": {
+            "ru": "Лучше выйти за 5 минут до окончания шоу, чтобы избежать очередей и долгого ожидания Uber до Монклоа.",
+            "es": "Salir 5 min antes del final para evitar colas y esperas largas de Uber hacia Moncloa."
+          },
+          "mapsLinks": [
+            {
+              "label": {
+                "ru": "Ипподром Сарсуэла",
+                "es": "Hipódromo de la Zarzuela"
+              },
+              "query": "Hipódromo de la Zarzuela Madrid"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "date": "2026-12-23",
+      "dayShort": {
+        "ru": "Ср",
+        "es": "Mié"
+      },
+      "dayNum": "23",
+      "dateFull": {
+        "ru": "Среда, 23 декабря",
+        "es": "Miércoles, 23 de diciembre"
+      },
+      "title": {
+        "ru": "Шопинг Botticelli и парк «Волшебное Рождество»",
+        "es": "Compras Botticelli y Mágicas Navidades"
+      },
+      "transport": {
+        "ru": "Uber по местным дорогам (возможна забастовка автобусов)",
+        "es": "Uber por carreteras locales (posible huelga de buses)"
+      },
+      "clothing": {
+        "ru": "Очень тёплая одежда и перчатки (вечер на улице)",
+        "es": "Abrigo térmico extra y guantes (tarde-noche al aire libre)"
+      },
+      "extraCold": true,
+      "stops": [
+        {
+          "time": "11:00–15:30",
+          "title": {
+            "ru": "ТЦ Plenilunio — обувь Botticelli",
+            "es": "C.C. Plenilunio — Calzado Botticelli"
+          },
+          "description": {
+            "ru": "Спокойный шопинг без спешки и обед прямо в торговом центре, чтобы не тратить время на возвращение в Велилью.",
+            "es": "Compras con calma y comida allí mismo para evitar volver a Velilla."
+          },
+          "mapsLinks": [
+            {
+              "label": {
+                "ru": "ТЦ Plenilunio",
+                "es": "C.C. Plenilunio"
+              },
+              "query": "Centro Comercial Plenilunio Madrid"
+            }
+          ]
+        },
+        {
+          "time": "16:00–23:00",
+          "title": {
+            "ru": "Парк «Волшебное Рождество» (Торрехон-де-Ардос)",
+            "es": "Mágicas Navidades (Torrejón de Ardoz)"
+          },
+          "description": {
+            "ru": "Прямой переезд на Uber из Plenilunio (~15 мин). Освещённые сады, световые ворота Puerta Mágica и «Полёт Санты» (единственный показ в 20:00).",
+            "es": "Enlace directo en Uber desde Plenilunio (~15 min). Jardines iluminados, Puerta Mágica y Vuelo de Santa (pase único 20:00)."
+          },
+          "alert": {
+            "ru": "Ехать сразу из Plenilunio; обязательно взять термоодежду, шапку и перчатки.",
+            "es": "Enlazar directo desde Plenilunio; llevar abrigo térmico y guantes."
+          },
+          "mapsLinks": [
+            {
+              "label": {
+                "ru": "Парк Mágicas Navidades",
+                "es": "Parque Mágicas Navidades"
+              },
+              "query": "Parque Mágicas Navidades Torrejón de Ardoz"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "date": "2026-12-24",
+      "dayShort": {
+        "ru": "Чт",
+        "es": "Jue"
+      },
+      "dayNum": "24",
+      "dateFull": {
+        "ru": "Четверг, 24 декабря",
+        "es": "Jueves, 24 de diciembre"
+      },
+      "title": {
+        "ru": "Сочельник: прогулка у озёр Велильи",
+        "es": "Nochebuena tranquila — Lagunas de Velilla"
+      },
+      "transport": {
+        "ru": "Пешком",
+        "es": "A pie"
+      },
+      "clothing": {
+        "ru": "Удобная одежда для прогулки",
+        "es": "Ropa cómoda de paseo"
+      },
+      "extraCold": false,
+      "stops": [
+        {
+          "time": "10:30–13:00",
+          "title": {
+            "ru": "Озёра Велильи (Lagunas de Velilla)",
+            "es": "Lagunas de Velilla"
+          },
+          "description": {
+            "ru": "Тихая прогулка по ровным природным тропам среди прибрежной зелени и водоплавающих птиц. Возвращение пешком домой, чтобы не спеша подготовить ужин в Сочельник.",
+            "es": "Paseo llano natural entre vegetación de ribera y aves acuáticas. Regreso a pie para preparar la cena de Nochebuena."
+          },
+          "mapsLinks": [
+            {
+              "label": {
+                "ru": "Озёра Велильи",
+                "es": "Lagunas de Velilla"
+              },
+              "query": "Lagunas de Velilla de San Antonio"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "date": "2026-12-25",
+      "dayShort": {
+        "ru": "Пт",
+        "es": "Vie"
+      },
+      "dayNum": "25",
+      "dateFull": {
+        "ru": "Пятница, 25 декабря",
+        "es": "Viernes, 25 de diciembre"
+      },
+      "title": {
+        "ru": "Рождество: обед и рождественские ярмарки",
+        "es": "Navidad — Comida madrileña y Mercadillos"
+      },
+      "transport": {
+        "ru": "Автобус 341 (праздничное расписание) + метро L1 (Antón Martín)",
+        "es": "Bus 341 (horario festivo) + Metro L1 (Antón Martín)"
+      },
+      "clothing": {
+        "ru": "Тёплая зимняя куртка",
+        "es": "Abrigo de invierno"
+      },
+      "extraCold": false,
+      "stops": [
+        {
+          "time": "13:15",
+          "title": {
+            "ru": "Таверна Taberna El Sur",
+            "es": "Taberna El Sur"
+          },
+          "description": {
+            "ru": "Праздничный обед с традиционной мадридской и испанской кухней в уютной атмосфере центра.",
+            "es": "Comida tradicional madrileña en un ambiente cálido en el centro."
+          },
+          "alert": {
+            "ru": "Заранее подтвердить работу ресторана и бронь столика на день Рождества (25 декабря).",
+            "es": "Confirmar previamente apertura y reserva para el día de Navidad."
+          },
+          "mapsLinks": [
+            {
+              "label": {
+                "ru": "Taberna El Sur",
+                "es": "Taberna El Sur"
+              },
+              "query": "Taberna El Sur Calle de la Torrecilla del Leal 12 Madrid"
+            }
+          ]
+        },
+        {
+          "time": "16:00–22:00",
+          "title": {
+            "ru": "Ярмарка на Пласа-Майор и городок «Ла Навиденья» (площадь Испании)",
+            "es": "Mercadillo de Plaza Mayor y La Navideña (Plaza de España)"
+          },
+          "description": {
+            "ru": "Более 100 красных ярмарочных домиков на Пласа-Майор, огромная сияющая ёлка и горячий шоколад с чуррос на площади Испании (без долгих очередей в San Ginés).",
+            "es": "Más de 100 casetas rojas, gran árbol iluminado y chocolate con churros en Plaza de España (evitando las colas de San Ginés)."
+          },
+          "audio": {
+            "src": "./audio/03_navidad_centro.mp3",
+            "title": {
+              "ru": "Аудиогид: Рождественский центр",
+              "es": "Audioguía: Navidad en el Centro"
+            }
+          },
+          "mapsLinks": [
+            {
+              "label": {
+                "ru": "Пласа-Майор",
+                "es": "Plaza Mayor"
+              },
+              "query": "Plaza Mayor Madrid"
+            },
+            {
+              "label": {
+                "ru": "Площадь Испании",
+                "es": "Plaza de España"
+              },
+              "query": "Plaza de España Madrid"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "date": "2026-12-26",
+      "dayShort": {
+        "ru": "Сб",
+        "es": "Sáb"
+      },
+      "dayNum": "26",
+      "dateFull": {
+        "ru": "Суббота, 26 декабря",
+        "es": "Sábado, 26 de diciembre"
+      },
+      "title": {
+        "ru": "Королевский дворец, сады, Ретиро и Серрано",
+        "es": "Palacio Real, Jardines, Retiro y Serrano"
+      },
+      "transport": {
+        "ru": "Автобус 341 + метро (Ópera / Retiro)",
+        "es": "Bus 341 + Metro (Ópera / Retiro)"
+      },
+      "clothing": {
+        "ru": "Удобная обувь и пальто",
+        "es": "Calzado cómodo y abrigo"
+      },
+      "extraCold": false,
+      "stops": [
+        {
+          "time": "10:30–13:30",
+          "title": {
+            "ru": "Королевский дворец (снаружи), сады Сабатини и Кампо-дель-Моро",
+            "es": "Palacio Real (exterior), Sabatini y Campo del Moro"
+          },
+          "description": {
+            "ru": "Прогулка по Оружейной площади (Plaza de la Armería), зеркальным садам Сабатини и прямой спуск в парк Кампо-дель-Моро по улице Cuesta de San Vicente (без лишнего обхода; павлины и лучшие виды на дворец).",
+            "es": "Paseo por Plaza de la Armería, Jardines de Sabatini y bajada directa al Campo del Moro por Cuesta de San Vicente (sin rodeos; pavos reales y vistas del palacio)."
+          },
+          "audio": {
+            "src": "./audio/02_palacio_jardines.mp3",
+            "title": {
+              "ru": "Аудиогид: Королевский дворец и сады",
+              "es": "Audioguía: Palacio Real y Jardines"
+            }
+          },
+          "mapsLinks": [
+            {
+              "label": {
+                "ru": "Сады Сабатини",
+                "es": "Jardines de Sabatini"
+              },
+              "query": "Jardines de Sabatini Madrid"
+            },
+            {
+              "label": {
+                "ru": "Кампо-дель-Моро",
+                "es": "Campo del Moro"
+              },
+              "query": "Campo del Moro Cuesta de San Vicente Madrid"
+            }
+          ]
+        },
+        {
+          "time": "15:30–19:30",
+          "title": {
+            "ru": "Парк Ретиро, ворота Алькала и витрины Серрано / Гойя",
+            "es": "Parque de El Retiro, Puerta de Alcalá y Serrano / Goya"
+          },
+          "description": {
+            "ru": "Большой пруд, Хрустальный дворец (Palacio de Cristal) и выход через ворота Алькала к праздничным витринам улиц Серрано и Гойя.",
+            "es": "Estanque Grande, Palacio de Cristal y salida por la Puerta de Alcalá para disfrutar de los escaparates navideños de Serrano y Goya."
+          },
+          "alert": {
+            "ru": "Желательно прийти в парк Ретиро до 16:30, чтобы спокойно полюбоваться им при дневном свете.",
+            "es": "Llegar al Retiro antes de las 16:30 para disfrutarlo con luz natural."
+          },
+          "audio": {
+            "src": "./audio/04_retiro_alcala.mp3",
+            "title": {
+              "ru": "Аудиогид: Парк Ретиро и ворота Алькала",
+              "es": "Audioguía: El Retiro y Puerta de Alcalá"
+            }
+          },
+          "mapsLinks": [
+            {
+              "label": {
+                "ru": "Парк Ретиро",
+                "es": "Parque de El Retiro"
+              },
+              "query": "Parque de El Retiro Madrid"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "transportGuide": {
+    "title": {
+      "ru": "🚌 Карта Tarjeta Multi: как пользоваться",
+      "es": "🚌 Tarjeta Multi: cómo funciona"
+    },
+    "intro": {
+      "ru": "Одна пластиковая карта Tarjeta Multi работает и в пригородных зелёных автобусах, и в метро Мадрида, но поездки по зонам считаются отдельно.",
+      "es": "Una sola Tarjeta Multi sirve para el bus verde interurbano y para el Metro/EMT, pero los títulos por zona son independientes."
+    },
+    "cards": [
+      {
+        "badge": {
+          "ru": "Зона B2 · Зелёный автобус 341",
+          "es": "Zona B2 · Bus verde 341"
+        },
+        "color": "green",
+        "text": {
+          "ru": "Междугородний автобус из Велильи в Мадрид (и обратно). Оплачивается билетом/абонементом для зоны B2 при входе у водителя.",
+          "es": "Autobús interurbano entre Velilla y Madrid. Requiere título válido de Zona B2 y se valida al subir junto al conductor."
+        }
+      },
+      {
+        "badge": {
+          "ru": "Зона A · Метро и синие автобусы EMT",
+          "es": "Zona A · Metro y buses azules EMT"
+        },
+        "color": "red",
+        "text": {
+          "ru": "Передвижение по центру Мадрида. На ту же карту можно записать билет на 10 поездок (Metrobús Zona A) в автоматах метро.",
+          "es": "Desplazamientos por el centro de Madrid. En la misma tarjeta se carga el bono de 10 viajes (Metrobús Zona A) en las máquinas del Metro."
+        }
+      }
+    ],
+    "note": {
+      "ru": "Важно: между зелёным автобусом 341 (зона B2) и метро / синими автобусами EMT (зона A) нет бесплатной пересадки — при входе в метро списывается отдельная поездка зоны A.",
+      "es": "Importante: no existe transbordo gratuito entre el Bus verde 341 (Zona B2) y el Metro/EMT (Zona A); al entrar al Metro se valida un viaje independiente de Zona A."
+    }
+  },
+  "phrases": {
+    "title": {
+      "ru": "💬 Полезные фразы на испанском",
+      "es": "💬 Frases útiles (ES / RU)"
+    },
+    "items": [
+      {
+        "es": "¡Hola! Buenos días / Buenas tardes",
+        "ru": "Здравствуйте! Доброе утро / Добрый день",
+        "pronunciation": "О́ла! Буэ́нос ди́ас / Буэ́нас та́рдес"
+      },
+      {
+        "es": "Dos chocolates con churros, por favor",
+        "ru": "Два горячих шоколада с чуррос, пожалуйста",
+        "pronunciation": "Дос чокола́тес кон чу́ррос, пор фаво́р"
+      },
+      {
+        "es": "La cuenta, por favor",
+        "ru": "Счёт, пожалуйста",
+        "pronunciation": "Ла куэ́нта, пор фаво́р"
+      },
+      {
+        "es": "Perdone, ¿dónde está el baño?",
+        "ru": "Извините, где находится туалет?",
+        "pronunciation": "Пердо́не, до́нде эста́ эль ба́ньо?"
+      },
+      {
+        "es": "Muchas gracias, ¡feliz Navidad!",
+        "ru": "Большое спасибо, с Рождеством!",
+        "pronunciation": "Му́час гра́сиас, фели́с Навида́д!"
+      },
+      {
+        "es": "Tenemos una reserva a nombre de…",
+        "ru": "У нас бронь на имя…",
+        "pronunciation": "Тене́мос у́на ресе́рва а но́мбре де…"
+      },
+      {
+        "es": "¿Por dónde se va al Metro?",
+        "ru": "Как пройти к метро?",
+        "pronunciation": "Пор до́нде се ва аль ме́тро?"
+      },
+      {
+        "es": "Un momento, por favor",
+        "ru": "Одну минутку, пожалуйста",
+        "pronunciation": "Ун моме́нто, пор фаво́р"
+      }
+    ]
+  },
+  "checklist": {
+    "title": {
+      "ru": "✅ Чек-лист перед выходом",
+      "es": "✅ Checklist antes de salir"
+    },
+    "items": [
+      {
+        "id": "tarjeta-multi",
+        "text": {
+          "ru": "Карта Tarjeta Multi (проверить поездки на автобус 341 и метро)",
+          "es": "Tarjeta Multi (comprobar viajes para Bus 341 y Metro)"
+        }
+      },
+      {
+        "id": "skyshow-tickets",
+        "text": {
+          "ru": "Билеты на шоу дронов SkyShow (22 декабря)",
+          "es": "Entradas de SkyShow de Drones (22 de diciembre)"
+        }
+      },
+      {
+        "id": "reserva-25",
+        "text": {
+          "ru": "Подтвердить бронь в Taberna El Sur на 25 декабря (13:15)",
+          "es": "Confirmar reserva en Taberna El Sur para el 25 de diciembre (13:15)"
+        }
+      },
+      {
+        "id": "abrigo-termico",
+        "text": {
+          "ru": "Тёплая термоодежда, шарф и перчатки для вечеров 22 и 23 декабря",
+          "es": "Abrigo térmico, bufanda y guantes para las tardes del 22 y 23"
+        }
+      },
+      {
+        "id": "powerbank",
+        "text": {
+          "ru": "Заряженный пауэрбанк (на морозе телефон разряжается быстрее)",
+          "es": "Batería externa cargada (con el frío el móvil se descarga antes)"
+        }
+      }
+    ]
+  }
+}

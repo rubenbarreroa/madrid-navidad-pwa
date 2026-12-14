@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512" role="img" aria-label="Зимний Мадрид">
+  <rect width="512" height="512" fill="#1F4E3D"/>
+  <circle cx="256" cy="256" r="204" fill="none" stroke="#C59B43" stroke-width="5" opacity="0.45"/>
+
+  <!-- 8-point Christmas star -->
+  <polygon
+    points="256,88 267,121 298,110 277,136 306,150 273,154 278,186 256,162 234,186 239,154 206,150 235,136 214,110 245,121"
+    fill="#C59B43"
+  />
+  <circle cx="256" cy="142" r="10" fill="#FAF6F0"/>
+
+  <!-- Minimalist layered pine tree -->
+  <polygon points="256,164 176,262 336,262" fill="#FAF6F0"/>
+  <polygon points="256,220 150,334 362,334" fill="#FAF6F0"/>
+  <polygon points="256,282 126,400 386,400" fill="#FAF6F0"/>
+
+  <!-- Tree trunk -->
+  <rect x="236" y="400" width="40" height="40" rx="6" fill="#C59B43"/>
+
+  <!-- Golden ornaments -->
+  <circle cx="256" cy="236" r="9" fill="#C59B43"/>
+  <circle cx="222" cy="304" r="9" fill="#C59B43"/>
+  <circle cx="290" cy="304" r="9" fill="#C59B43"/>
+  <circle cx="192" cy="370" r="10" fill="#C59B43"/>
+  <circle cx="256" cy="364" r="10" fill="#C59B43"/>
+  <circle cx="320" cy="370" r="10" fill="#C59B43"/>
+
+  <!-- Subtle winter stars -->
+  <circle cx="136" cy="176" r="5" fill="#FAF6F0" opacity="0.7"/>
+  <circle cx="378" cy="192" r="5" fill="#FAF6F0" opacity="0.7"/>
+  <circle cx="118" cy="272" r="4" fill="#C59B43" opacity="0.75"/>
+  <circle cx="394" cy="284" r="4" fill="#C59B43" opacity="0.75"/>
+</svg>
